@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Лабораторная работа №1</title>
+
+<style>
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0f0f0f, #1a1a1a);
+    color: #eaeaea;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+
+header {
+    background: linear-gradient(to right, #111, #1f1f1f);
+    padding: 30px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+
+nav {
+    background-color: #141414;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 20px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff4d4d;
+}
+
+
+main {
+    padding: 30px;
+}
+
+section {
+    background-color: rgba(25, 25, 25, 0.95);
+    margin-bottom: 40px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+h2 {
+    border-left: 4px solid #ff4d4d;
+    padding-left: 15px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.highlight {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+
+.joke {
+    margin-bottom: 25px;
+}
+
+.joke img {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+
+.content-review p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+.quotes {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.quotes li {
+    margin-bottom: 10px;
+    font-style: italic;
+    color: #ccc;
+    position: relative;
+}
+
+.quotes li::before {
+    content: "❝ ";
+    color: #ff4d4d;
+}
+
+
+.clip-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.clip-gallery img {
+    width: 100%;
+    border-radius: 10px;
+    filter: brightness(0.85) contrast(1.1);
+    transition: all 0.4s ease;
+}
+
+.clip-gallery img:hover {
+    transform: scale(1.05);
+    filter: brightness(1) contrast(1.2);
+    box-shadow: 0 0 20px rgba(255, 77, 77, 0.6);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead {
+    background-color: #222;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #1c1c1c;
+}
+
+tfoot {
+    background-color: #111;
+    font-weight: bold;
+}
+
+
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Лабораторная работа №1</h1>
+    <p>Веб-программирование</p>
+</header>
+
+<nav>
+    <a href="#jokes">Анекдоты</a>
+    <a href="#content">Контент</a>
+    <a href="#matches">Матчи</a>
+</nav>
+
+<main>
+
+<section id="jokes">
+    <h2>Анекдоты</h2>
+
+    <article class="joke">
+        <p>Подходит свинья к розетке и говорит: "Че, замуровали тебя, братан?"</p>
+        <img src="images/joke1.png" alt="Анекдот 1">
+    </article>
+
+    <article class="joke">
+        <p>— Почему программисты не любят гулять?  
+        — Потому что на улице слишком много багов.</p>
+        <img src="images/joke2.png" alt="Анекдот 2">
+    </article>
+
+    <article class="joke">
+        <p>— Что делает программист, когда заходит в бар?  
+        — Заказывает root-пиво.</p>
+        <img src="images/joke3.png" alt="Анекдот 3">
+    </article>
+</section>
+
+<section id="content">
+    <h2>Последний просмотренный контент</h2>
+
+    <article class="content-review">
+        <h3>Клип "Syrena" — Markul</h3>
+
+        <p>
+            Клип выполнен в мрачной кинематографичной стилистике,
+            с выразительной атмосферой и эмоциональной подачей.
+        </p>
+
+        <p class="highlight">
+            Видео создаёт ощущение напряжения и глубины,
+            что делает его особенно запоминающимся.
+        </p>
+
+        <h4>Цитаты из клипа:</h4>
+        <ul class="quotes">
+            <li>Я была еще до того, как придумали любовь, мной наслаждались и будут наслаждаться, пока на земле не останется последних 2 человека.</li>
+            <li>Я так и не смог расставить настройки, чтобы любить людей</li>
+            <li>Так надо всё успеть и всё будет, но ничто не будет прежним</li>
+        </ul>
+
+        <h4>Кадры из клипа:</h4>
+
+        <div class="clip-gallery">
+            <img src="images/syrena1.png" alt="Кадр 1">
+            <img src="images/syrena2.png" alt="Кадр 2">
+            <img src="images/syrena3.png" alt="Кадр 3">
+        </div>
+
+    </article>
+</section>
+
+<section id="matches">
+    <h2>Матчи ФК «Сочи»</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Дата</th>
+                <th>Матч</th>
+                <th>Счёт</th>
+                <th>Время</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4"></td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+</main>
+
+<footer>
+    <p>Выполнил: Владыкин КС-26</p>
+</footer>
+
+</body>
+</html>
